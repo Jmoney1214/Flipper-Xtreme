@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial Summary</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="phone">
+      <header class="top-bar">
+        <div class="doc-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" />
+            <path d="M14 3v6h6" />
+            <path d="M9 13h6" />
+            <path d="M9 17h6" />
+          </svg>
+        </div>
+        <div class="blurred-pill" aria-hidden="true"></div>
+      </header>
+
+      <main class="content">
+        <section class="card total">
+          <p class="amount">$98,370.32</p>
+          <p class="meta">136 transactions • 19 categories</p>
+        </section>
+
+        <section class="card income">
+          <div class="label-row">
+            <span class="currency">$</span>
+            <span class="label">Net Income</span>
+          </div>
+          <p class="amount">$22,202.02</p>
+          <p class="meta">Profit for this period</p>
+        </section>
+
+        <section class="card detail">
+          <div class="stripe green"></div>
+          <div class="detail-body">
+            <div>
+              <p class="title green-text">Revenue</p>
+              <p class="meta">12 categories • 107 transactions</p>
+            </div>
+            <div class="detail-right">
+              <p class="amount green-text">$120,572.34</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card detail">
+          <div class="stripe red"></div>
+          <div class="detail-body">
+            <div>
+              <p class="title red-text">Expenses</p>
+              <p class="meta">19 categories • 136 transactions</p>
+            </div>
+            <div class="detail-right">
+              <p class="amount red-text">$98,370.32</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav">
+        <div class="nav-item">
+          <span class="icon">▦</span>
+          <span>Home</span>
+        </div>
+        <div class="nav-item">
+          <span class="icon">⬆︎</span>
+          <span>Upload</span>
+        </div>
+        <div class="nav-item">
+          <span class="icon">📄</span>
+          <span>P&amp;L</span>
+        </div>
+        <div class="nav-item active">
+          <span class="icon">◔</span>
+          <span>Breakdown</span>
+        </div>
+        <div class="nav-item">
+          <span class="icon">•••</span>
+          <span>More</span>
+        </div>
+      </nav>
+    </div>
+  </body>
+</html>
